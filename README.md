@@ -6,6 +6,7 @@ GPG Fingerprint: [51EC FFAD 468B D902](https://keys.openpgp.org/vks/v1/by-finger
 
 **Preferred social links:**
 - Matrix: [@fangcat_dev:pub.solar](https://matrix.to/#/@fangcat_dev:pub.solar)
+- Mastodon: <a rel="me" href="https://m.cmx.im/@fangcat_dev">@fangcat_dev@m.cmx.im</a>
 - Telegram: [@fangcatf](https://t.me/fangcatf)
 
 > 反复投上幽灵般的反对票
